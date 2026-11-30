@@ -1,0 +1,6 @@
+{
+  "name": "WorkLink",
+  "description": "Hyperlocal on-demand platform connecting customers with verified neighborhood plumbers, electricians, carpenters, and daily helpers.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
